@@ -6,8 +6,44 @@
     "totalReviews": 6153,
     "address": "Eğitim Mh. Azra Sk. No:10 D:C, Kadıköy / İstanbul"
   },
-  "lastSync": "2026-12-06T12:58:48.582547",
+  "lastSync": "2026-12-06T21:13:04.019910",
   "reviews": [
+    {
+      "id": "gmap-89c1ff9736",
+      "name": "Sümeyye ÇETİN",
+      "date": "2 ay önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "İntercomumun tekerleği düşmüştü kulaklığı çalışmıyordu. Garantisini iki ay kala bizimle Mert bey ilgilendi. Montajını muhteşem yaptı. Biz çok memnun ve mutlu kaldık çok teşekkür ederiz emeklerine sağlık. ✌️",
+      "isNew": false
+    },
+    {
+      "id": "gmap-bd6b0623c5",
+      "name": "Alper Aydın",
+      "date": "bir ay önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "Herkesin memnun olduğu kadar var. Müşteri memnuniyetini önemsiyorlar. Teşekkür ederim hem satış olan dükkanda hem teknik serviste ilgilendiler. Sırada beklerken diğer müşterilere olan ilgilerini de gördüm. Böyle devam eder umarım. Bol kazançları olsun.",
+      "isNew": false
+    },
+    {
+      "id": "gmap-818cc9cfe4",
+      "name": "Ali Candan",
+      "date": "2 ay önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "Öncelikle Nehir hanıma hızlı geri dönüşü ve çözümcül yaklaşımı için çok teşekkür ederim, merak ettiğim ne varsa yanıtladı bilgilendirdi.\nVe ürün gerçekten çok kaliteli parasından fazlasını hakediyor. Satış sonrası destek, mağaza iletişimi çok iyi.",
+      "isNew": false
+    },
+    {
+      "id": "gmap-ac5ac35a85",
+      "name": "Hasan TAŞCI",
+      "date": "3 ay önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "Bundan yaklaşık 1 ay önce mağazadan eşimle birlikte 6100 ve 2300 intercom modellerini alıp kurulumunu yaptırmıştık. Saolsun Doğukan bey bizimle ilk andan itibaren gayet güzel ilgilendi. Ürünleri ve kullanımını detaylı olarak anlattı. Daha …",
+      "isNew": false
+    },
     {
       "id": "gmap-48031506d4",
       "name": "Alper Aydın",
