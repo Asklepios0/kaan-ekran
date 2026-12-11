@@ -7,8 +7,17 @@ const FALLBACK_DATA = {
     "totalReviews": 6153,
     "address": "Eğitim Mh. Azra Sk. No:10 D:C, Kadıköy / İstanbul"
   },
-  "lastSync": "2026-12-10T23:52:09.787988",
+  "lastSync": "2026-12-11T14:03:48.044351",
   "reviews": [
+    {
+      "id": "gmap-70cb5dec36",
+      "name": "Rıza Avcu",
+      "date": "4 gün önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "5 dakka sürmedi vallahi Pazar günü akşamın 18:00 olmadına rağmen Su hanım maşaAllah 2 dakkada halletti çok saolun iyiki bu markayı seçmişim çok teşekkürler",
+      "isNew": false
+    },
     {
       "id": "gmap-89c1ff9736",
       "name": "Sümeyye ÇETİN",
