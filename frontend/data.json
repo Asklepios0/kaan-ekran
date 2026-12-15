@@ -6,8 +6,17 @@
     "totalReviews": 6153,
     "address": "Eğitim Mh. Azra Sk. No:10 D:C, Kadıköy / İstanbul"
   },
-  "lastSync": "2026-12-14T22:03:14.226727",
+  "lastSync": "2026-12-15T16:27:48.918908",
   "reviews": [
+    {
+      "id": "gmap-b79cbc805d",
+      "name": "Ömer Gülice",
+      "date": "5 gün önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "Ben böyle birşey hayatımda görmedim. İlk defa aldığım elektrik bir üründe karşımda bir muhatap gördüm herhangi bir sorunda daima yanınızda oluyorlar. İntercom cihazımı garantiye gönderdim yeni cihaz gönderimi yapıp yeni kutusu ile 3 gün …",
+      "isNew": false
+    },
     {
       "id": "gmap-777226d9e2",
       "name": "Rıza Avcu",
