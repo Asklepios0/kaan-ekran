@@ -7,8 +7,17 @@ const FALLBACK_DATA = {
     "totalReviews": 6153,
     "address": "Eğitim Mh. Azra Sk. No:10 D:C, Kadıköy / İstanbul"
   },
-  "lastSync": "2026-12-16T07:54:23.482440",
+  "lastSync": "2026-12-16T18:42:59.882930",
   "reviews": [
+    {
+      "id": "gmap-521003f6c4",
+      "name": "Ömer Gülice",
+      "date": "6 gün önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "Ben böyle birşey hayatımda görmedim. İlk defa aldığım elektrik bir üründe karşımda bir muhatap gördüm herhangi bir sorunda daima yanınızda oluyorlar. İntercom cihazımı garantiye gönderdim yeni cihaz gönderimi yapıp yeni kutusu ile 3 gün …",
+      "isNew": false
+    },
     {
       "id": "gmap-b79cbc805d",
       "name": "Ömer Gülice",
