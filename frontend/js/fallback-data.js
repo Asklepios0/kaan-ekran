@@ -7,8 +7,26 @@ const FALLBACK_DATA = {
     "totalReviews": 6153,
     "address": "Eğitim Mh. Azra Sk. No:10 D:C, Kadıköy / İstanbul"
   },
-  "lastSync": "2026-12-17T06:56:49.476487",
+  "lastSync": "2026-12-17T14:02:25.405102",
   "reviews": [
+    {
+      "id": "gmap-050341314e",
+      "name": "Ömer Gülice",
+      "date": "bir hafta önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "Ben böyle birşey hayatımda görmedim. İlk defa aldığım elektrik bir üründe karşımda bir muhatap gördüm herhangi bir sorunda daima yanınızda oluyorlar. İntercom cihazımı garantiye gönderdim yeni cihaz gönderimi yapıp yeni kutusu ile 3 gün …",
+      "isNew": false
+    },
+    {
+      "id": "gmap-477b1b3297",
+      "name": "Mehmet Delen",
+      "date": "2 ay önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "Öncelikle GAMZE hanıma çok ama çok teşekkür ederim çok güzel ilgilendi benimle aldığım bir ürün hakkında yardımcı oldu saatlerce uğraştı emeğine saglık 🙏ilgi ve alakası için ve sorunumu halletti ve Kaan elektronik ve knmaster çok teşekkür …",
+      "isNew": false
+    },
     {
       "id": "gmap-521003f6c4",
       "name": "Ömer Gülice",
