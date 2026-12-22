@@ -7,8 +7,17 @@ const FALLBACK_DATA = {
     "totalReviews": 6153,
     "address": "Eğitim Mh. Azra Sk. No:10 D:C, Kadıköy / İstanbul"
   },
-  "lastSync": "2026-12-22T11:12:05.839535",
+  "lastSync": "2026-12-22T18:54:12.752537",
   "reviews": [
+    {
+      "id": "gmap-4646348ac8",
+      "name": "barış erdinç",
+      "date": "4 gün önce",
+      "stars": 5,
+      "starsHtml": "&#9733;&#9733;&#9733;&#9733;&#9733;",
+      "text": "Kn6100 Pro intercom ses açma +  ve -tusu düştü - tuşu buldum diyeri yok sitelerinden sorunu anlatim yollami söylediler cihazin arka kapağı değişeni söyledi 600 yt fiyat bana çok geldi bir tuş için ben geri gönderme lerini istedi  sağolsun …",
+      "isNew": false
+    },
     {
       "id": "gmap-4ad910e1e2",
       "name": "Rıza Avcu",
