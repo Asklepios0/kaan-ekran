@@ -7,7 +7,7 @@ const FALLBACK_DATA = {
     "totalReviews": 6153,
     "address": "Eğitim Mh. Azra Sk. No:10 D:C, Kadıköy / İstanbul"
   },
-  "lastSync": "2026-12-27T20:28:18.328592",
+  "lastSync": "2026-12-28T00:43:18.832818",
   "reviews": [
     {
       "id": "gmap-4adaf9f162",
